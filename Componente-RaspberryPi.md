@@ -1,3 +1,5 @@
+[![N|Solid](https://www.dcc.fc.up.pt/site/front/img/logos/fcup-blue.png)]()
+
 A componente físico RaspberryPi do nosso sistema é responsável por enviar a stream de vídeo para o android, receber comandos para controlar o alphabot e envia-los para o arduino.
 
 ## Servidor de Vídeo
