@@ -1,0 +1,1 @@
+como é que comunicam entre si as varias partes (...)
