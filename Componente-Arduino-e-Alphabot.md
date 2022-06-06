@@ -1,6 +1,6 @@
 [![N|Solid](https://www.dcc.fc.up.pt/site/front/img/logos/fcup-blue.png)]()
 
-O componente Arduino é responsável por fazer as leituras dos sensores de distância de acordo com uma certa frequência T e quantificar esse valores para reportar para o componente RaspBerry PI. Ao mesmo tempo também é de responsabilidade do Arduino o cálculo da corrente de output para os motores CC, levando em consideração os inputs de controle que este recebe do componente RaspBerry PI
+O componente Arduino é responsável por fazer as leituras dos sensores de distância de acordo com uma certa frequência T e quantificar esse valores para reportar para o componente RaspBerry PI. Ao mesmo tempo também é de responsabilidade do Arduino o cálculo da corrente de output para os motores CC, levando em consideração os inputs de controle que este recebe do componente RaspBerry PI.
 
 ### Material
 
