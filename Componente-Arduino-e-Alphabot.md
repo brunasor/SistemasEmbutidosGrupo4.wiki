@@ -13,6 +13,3 @@ Para importar o código para o Arduino, foi utilizado o IDE oficial do Arduino q
 * 4 Breadboard BB400
 * 1 Raspberry Pi 3 B
 * 1 Raspberry Pi Camera Board
-
-### Funções
-* (por as funçoes e o que fazem)
