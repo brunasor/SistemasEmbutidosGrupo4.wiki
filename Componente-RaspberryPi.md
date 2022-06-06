@@ -3,7 +3,7 @@ A componente físico RaspberryPi do nosso sistema é responsável por enviar a s
 ## Servidor de Vídeo
 O servidor de vídeo utiliza o protocolo MJPEG, desta forma, envia continuamente imagens para serem visualizadas no smartphone.
 
-Para iniciar o servidor, basta introduzir o seguinte comando: **./** Irá ser aberto o servidor na porta 8000. 
+Para iniciar o servidor, basta introduzir o seguinte comando: **./stream.py** Irá ser aberto o servidor na porta 8000. 
 Poderá também ser acessado pela web em <ip_raspberry>:8000.
 
 
