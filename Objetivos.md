@@ -9,4 +9,4 @@ Este projeto consiste no desenvolvimento de um carro com quatro sensores de dist
 emitem sinal sonoro que vai aumentando com a proximidade a um objeto) e uma câmara que
 auxilia no estacionamento. Para além disso o carro é controlado remotamente por uma aplicação
 mobile que pode ser instalada tanto em Android ou Iphone. Através dessa aplicação o utilizador
-pode ter uma visão em tempo real do Alphabot
+pode ter uma visão em tempo real do Alphabot.
