@@ -1,10 +1,10 @@
 # Aplicatiovo de controle e visualização
-## Android/IOS
 
-[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
+
+[![N|Solid](https://www.dcc.fc.up.pt/site/front/img/logos/fcup-blue.png)]()
 
 [![Build Status](https://travis-ci.org/joemccann/dillinger.svg?branch=master)]()
-
+### Android/IOS
 Por meio dessa aplicativo é possivel visualizar o video em tempo real transmitido pelo Raspberry Pi e ter controle sobre a movimentação do Alphabot. É também possivel a partir desta aplicação a configuração dinâmica das fontes para transmissão dos comandos de movimento, como também para a receção do video.
 
 - ✨Magic ✨
