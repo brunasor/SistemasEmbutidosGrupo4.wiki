@@ -1,3 +1,5 @@
+[![N|Solid](https://www.dcc.fc.up.pt/site/front/img/logos/fcup-blue.png)]()
+
 ### Parking Assistance
 
 O presente projeto tem como objetivo a exposição do desenvolvimento do projeto Parking Assistance elaborado no âmbito da unidade curricular de Sistemas Embutidos. 
