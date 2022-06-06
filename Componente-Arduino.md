@@ -4,7 +4,9 @@ O componente Arduino é responsável (...)
 
 ### Material
 
-* (...)
+* 4 sensores ultrassónicos
+* 1 câmara
+* 1 buzzer passivo 5V
 
 ### Funções
 * (por as funçoes e o que fazem)
