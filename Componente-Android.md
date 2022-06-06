@@ -1,4 +1,4 @@
-# Aplicatiovo de controle e visualização
+# Aplicação de controlo e visualização
 
 
 [![N|Solid](https://www.dcc.fc.up.pt/site/front/img/logos/fcup-blue.png)]()
