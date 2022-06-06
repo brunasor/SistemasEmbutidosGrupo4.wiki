@@ -6,4 +6,4 @@
 4. [Componente RaspberryPi](https://github.com/brunasor/SistemasEmbutidosGrupo4/wiki/Componente-Raspberry)
 5. [Componente Android](https://github.com/brunasor/SistemasEmbutidosGrupo4/wiki/Componente-Android)
 6. [Protocolo de Comunicação](https://github.com/brunasor/SistemasEmbutidosGrupo4/wiki/Protocolo-de-Comunica%C3%A7%C3%A3o)
-7. [Timeline e Milestones](https://github.com/brunasor/SistemasEmbutidosGrupo4/wiki/Timeline-e-Milestones)
+7. [Timeline](https://github.com/brunasor/SistemasEmbutidosGrupo4/wiki/Timeline)
