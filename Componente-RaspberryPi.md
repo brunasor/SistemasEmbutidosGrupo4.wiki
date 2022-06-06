@@ -1,8 +1,22 @@
-A componente físico RaspberryPi do nosso sistema é responsável por (...)
+A componente físico RaspberryPi do nosso sistema é responsável por enviar a stream de vídeo para o android, receber comandos para controlar o alphabot e envia-los para o arduino.
 
-### Funções
+## Servidor de Vídeo
+O servidor de vídeo utiliza o protocolo MJPEG, desta forma, envia continuamente imagens para serem visualizadas no smartphone.
 
-* (funcoes que usamos)
+Para iniciar o servidor, basta introduzir o seguinte comando: **./**
 
-### Protocolos 
-* (protocolos usados)
+
+## Servidor de Gestão de Controlos
+Este servidor é uma API REST onde recebe um comando e processa-o para o arduino.
+Os possiveis comandos que recebe são:
+* UP
+* DOWN
+* LEFT
+* RIGHT
+* DR - Diagonal direita
+* DL - Diagonal esquerda
+* HORN - O alphabot irá reproduzir um dos seguintes sons: "The Imperial March - Star Wars" ou "The Legend of Zelda Main Theme"
+
+Para iniciar o servidor, basta introduzir o seguinte comando: **./**
+
+
