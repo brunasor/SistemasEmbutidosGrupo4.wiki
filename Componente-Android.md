@@ -67,8 +67,8 @@ void sendDirection(String action, double z) {
 
 Para instalar o Aplicativo basta ter o flutter instalado na maquina local ou usar algum enviroment online e executar os seguintes comandos dentro da pasta principal.
 ```sh
-pub build
-pub build
+flutter pub get
+flutter pub run --no-sound-null-safety
 ```
 [//]: # (These are reference links used in the body of this note and get stripped out when the markdown processor does its job. There is no need to format nicely because it shouldn't be seen. Thanks SO - http://stackoverflow.com/questions/4823468/store-comments-in-markdown-syntax)
 
