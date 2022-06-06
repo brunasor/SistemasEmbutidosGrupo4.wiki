@@ -2,3 +2,6 @@
 
 1. [Objetivos](https://github.com/brunasor/SistemasEmbutidosGrupo4/wiki/Objetivos)
 2. [Requisitos](https://github.com/brunasor/SistemasEmbutidosGrupo4/wiki/Requisitos)
+3. [Componente Arduino](https://github.com/brunasor/SistemasEmbutidosGrupo4/wiki/Componente-Arduino)
+4. [Componente RaspberryPi](https://github.com/brunasor/SistemasEmbutidosGrupo4/wiki/Componente-Raspberry)
+5. [Componente Android](https://github.com/brunasor/SistemasEmbutidosGrupo4/wiki/Componente-Android)
